@@ -1,0 +1,8 @@
+.scrolbar-hide::-webkit-scrollbar{
+	display: none;
+}
+
+.scrolbar-hide {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
